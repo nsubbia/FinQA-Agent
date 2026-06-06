@@ -1,0 +1,40 @@
+# ── Secrets ──────────────────────────────────────────────────
+.env
+*.env.local
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# ── Virtual envs ─────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ──────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Datasets / artefacts ─────────────────────────────────────
+*.parquet
+*.arrow
+data/raw/
+data/processed/
+
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
